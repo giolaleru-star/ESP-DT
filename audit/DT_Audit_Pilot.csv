@@ -1,0 +1,16 @@
+Check,Passed
+allFinite,1
+rulValid,1
+rulMonotonic,1
+degradationMonotonic,1
+failureEndpoints,1
+physicalBounds,1
+motorPumpCoupling,1
+faultObservability,1
+torqueBalance,1
+calibrationRange,1
+partitionDisjoint,1
+partitionComplete,1
+validationPresent,1
+expectedCounts,1
+PASS,1

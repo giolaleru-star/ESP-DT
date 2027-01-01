@@ -1,0 +1,4 @@
+Trajectories: 140 (train 98, validation 21, test 21)
+Samples: 99566 (healthy 18020, degraded 81546)
+Sampling interval: 0.10 h; failure range 45-90 h; onset range 3-8 h
+Frequency-command correction applied: 0

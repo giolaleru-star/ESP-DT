@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "ESP-DT: A physics-based digital twin and audited run-to-failure dataset of an electrical submersible pump"
+version: 1.0.0
+date-released: 2026-12-29        # change if you release on another day
+license: [MIT, CC-BY-4.0]
+repository-code: "https://github.com/YOUR-USERNAME/ESP-DT"     # put your GitHub username
+authors:
+  - family-names: Olaleru
+    given-names: Grace Idowu
+    affiliation: "Department of Electronic and Electrical Engineering, Obafemi Awolowo University, Ile-Ife, Nigeria"
+    orcid: "https://orcid.org/0009-0005-2460-7952"
+  - family-names: Jubril
+    given-names: Abimbola Muhideen
+    affiliation: "Department of Electronic and Electrical Engineering, Obafemi Awolowo University, Ile-Ife, Nigeria"
+  - family-names: Ayodele
+    given-names: Kayode Peter
+    affiliation: "Department of Electronic and Electrical Engineering, Obafemi Awolowo University, Ile-Ife, Nigeria"
+    orcid: "https://orcid.org/0000-0003-4429-9481"
+  - family-names: Temitayo
+    given-names: Evelyn Damilola
+    affiliation: "University of Ilorin, Ilorin, Kwara State, Nigeria"
+    orcid: "https://orcid.org/0009-0006-5483-2891"
+keywords: [electrical submersible pump, digital twin, predictive maintenance, run-to-failure, remaining useful life, fault diagnosis]

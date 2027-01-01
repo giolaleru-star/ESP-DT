@@ -1,0 +1,15 @@
+Export started 28-Dec-2026 10:57:53
+[code] copied 01_DigitalTwin
+[code] copied common
+[code] copied RUN_ALL_ESP_PdM.m
+[code] copied run_ALL_v20.m
+[data] dataset file: C:\Users\Grace Sax\Downloads\ESP_PdM_Thesis_MATLAB\results\MAT_Results\DigitalTwin\ESP_RUL_Full_Dataset_v13.mat
+[data] found 140 trajectories (cell array of tables at S.DS.trajectories)
+[data] 99566 samples written; split.csv written
+[data] data_dictionary.csv: 36 columns (thesis says 36)
+[audit] copied DT_Audit_Full.csv
+[audit] copied DT_Audit_Pilot.csv
+[audit] copied DT_Fault_Observability.csv
+[figures] copied DigitalTwin
+[env] generator needs: MATLAB
+Export finished 28-Dec-2026 10:58:14

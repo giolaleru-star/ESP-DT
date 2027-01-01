@@ -1,0 +1,859 @@
+
+#################### STAGE: DigitalTwin ####################
+Frequency-command correction: 0 (0 = thesis dataset)
+=== ESP DIGITAL TWIN v13 PILOT DATASET ===
+Scenarios: 7 | trajectories/scenario: 3 | total: 21
+Generated   1/ 21: healthy            | Tf= 90.000 h | samples=901
+Generated   2/ 21: healthy            | Tf= 90.000 h | samples=901
+Generated   3/ 21: healthy            | Tf= 90.000 h | samples=901
+Generated   4/ 21: pump_wear          | Tf= 64.399 h | samples=645
+Generated   5/ 21: pump_wear          | Tf= 52.063 h | samples=522
+Generated   6/ 21: pump_wear          | Tf= 83.529 h | samples=837
+Generated   7/ 21: scaling            | Tf= 48.187 h | samples=483
+Generated   8/ 21: scaling            | Tf= 58.887 h | samples=590
+Generated   9/ 21: scaling            | Tf= 71.233 h | samples=714
+Generated  10/ 21: bearing_wear       | Tf= 77.649 h | samples=778
+Generated  11/ 21: bearing_wear       | Tf= 71.514 h | samples=717
+Generated  12/ 21: bearing_wear       | Tf= 77.494 h | samples=776
+Generated  13/ 21: motor_electrical   | Tf= 57.967 h | samples=581
+Generated  14/ 21: motor_electrical   | Tf= 83.861 h | samples=840
+Generated  15/ 21: motor_electrical   | Tf= 53.465 h | samples=536
+Generated  16/ 21: shaft_degradation  | Tf= 69.586 h | samples=697
+Generated  17/ 21: shaft_degradation  | Tf= 78.719 h | samples=789
+Generated  18/ 21: shaft_degradation  | Tf= 61.783 h | samples=619
+Generated  19/ 21: combined           | Tf= 75.650 h | samples=758
+Generated  20/ 21: combined           | Tf= 84.749 h | samples=849
+Generated  21/ 21: combined           | Tf= 58.802 h | samples=590
+Saved: C:\Users\Grace Sax\Downloads\ESP_PdM_Thesis_MATLAB\results\_work\DigitalTwin\ESP_RUL_Pilot_Dataset_v13.mat
+
+============================================================
+ESP DIGITAL TWIN v13 — FINAL ENGINEERING AUDIT
+============================================================
+Trajectories: 21 | train=7 val=7 test=7 | RUL=18
+Finite=1 | RUL valid=1 | RUL monotonic=1 | D monotonic=1
+Failure endpoints=1 | physical bounds=1 | motor-pump coupling=1
+Torque balance=1 | calibration range=1 | fault observability=1
+Partition disjoint=1 | complete=1 | validation present=1
+STATUS: PASS — dataset accepted for Objectives 1–5.
+=== ESP DIGITAL TWIN v13 FULL DATASET ===
+Scenarios: 7 | trajectories/scenario: 20 | total: 140
+Generated   1/140: healthy            | Tf= 90.000 h | samples=901
+Generated   2/140: healthy            | Tf= 90.000 h | samples=901
+Generated   3/140: healthy            | Tf= 90.000 h | samples=901
+Generated   4/140: healthy            | Tf= 90.000 h | samples=901
+Generated   5/140: healthy            | Tf= 90.000 h | samples=901
+Generated   6/140: healthy            | Tf= 90.000 h | samples=901
+Generated   7/140: healthy            | Tf= 90.000 h | samples=901
+Generated   8/140: healthy            | Tf= 90.000 h | samples=901
+Generated   9/140: healthy            | Tf= 90.000 h | samples=901
+Generated  10/140: healthy            | Tf= 90.000 h | samples=901
+Generated  11/140: healthy            | Tf= 90.000 h | samples=901
+Generated  12/140: healthy            | Tf= 90.000 h | samples=901
+Generated  13/140: healthy            | Tf= 90.000 h | samples=901
+Generated  14/140: healthy            | Tf= 90.000 h | samples=901
+Generated  15/140: healthy            | Tf= 90.000 h | samples=901
+Generated  16/140: healthy            | Tf= 90.000 h | samples=901
+Generated  17/140: healthy            | Tf= 90.000 h | samples=901
+Generated  18/140: healthy            | Tf= 90.000 h | samples=901
+Generated  19/140: healthy            | Tf= 90.000 h | samples=901
+Generated  20/140: healthy            | Tf= 90.000 h | samples=901
+Generated  21/140: pump_wear          | Tf= 71.632 h | samples=718
+Generated  22/140: pump_wear          | Tf= 56.745 h | samples=569
+Generated  23/140: pump_wear          | Tf= 54.106 h | samples=543
+Generated  24/140: pump_wear          | Tf= 82.850 h | samples=830
+Generated  25/140: pump_wear          | Tf= 65.215 h | samples=654
+Generated  26/140: pump_wear          | Tf= 75.863 h | samples=760
+Generated  27/140: pump_wear          | Tf= 75.665 h | samples=758
+Generated  28/140: pump_wear          | Tf= 89.616 h | samples=898
+Generated  29/140: pump_wear          | Tf= 54.074 h | samples=542
+Generated  30/140: pump_wear          | Tf= 72.673 h | samples=728
+Generated  31/140: pump_wear          | Tf= 67.240 h | samples=674
+Generated  32/140: pump_wear          | Tf= 72.180 h | samples=723
+Generated  33/140: pump_wear          | Tf= 81.951 h | samples=821
+Generated  34/140: pump_wear          | Tf= 60.851 h | samples=610
+Generated  35/140: pump_wear          | Tf= 79.400 h | samples=795
+Generated  36/140: pump_wear          | Tf= 59.791 h | samples=599
+Generated  37/140: pump_wear          | Tf= 54.916 h | samples=551
+Generated  38/140: pump_wear          | Tf= 50.763 h | samples=509
+Generated  39/140: pump_wear          | Tf= 71.959 h | samples=721
+Generated  40/140: pump_wear          | Tf= 78.614 h | samples=788
+Generated  41/140: scaling            | Tf= 80.752 h | samples=809
+Generated  42/140: scaling            | Tf= 81.936 h | samples=821
+Generated  43/140: scaling            | Tf= 77.334 h | samples=775
+Generated  44/140: scaling            | Tf= 49.040 h | samples=492
+Generated  45/140: scaling            | Tf= 82.934 h | samples=831
+Generated  46/140: scaling            | Tf= 70.992 h | samples=711
+Generated  47/140: scaling            | Tf= 52.176 h | samples=523
+Generated  48/140: scaling            | Tf= 66.739 h | samples=669
+Generated  49/140: scaling            | Tf= 64.098 h | samples=642
+Generated  50/140: scaling            | Tf= 50.081 h | samples=502
+Generated  51/140: scaling            | Tf= 88.276 h | samples=884
+Generated  52/140: scaling            | Tf= 58.566 h | samples=587
+Generated  53/140: scaling            | Tf= 87.201 h | samples=874
+Generated  54/140: scaling            | Tf= 52.950 h | samples=531
+Generated  55/140: scaling            | Tf= 63.683 h | samples=638
+Generated  56/140: scaling            | Tf= 76.244 h | samples=764
+Generated  57/140: scaling            | Tf= 65.298 h | samples=654
+Generated  58/140: scaling            | Tf= 85.328 h | samples=855
+Generated  59/140: scaling            | Tf= 61.765 h | samples=619
+Generated  60/140: scaling            | Tf= 56.208 h | samples=564
+Generated  61/140: bearing_wear       | Tf= 79.459 h | samples=796
+Generated  62/140: bearing_wear       | Tf= 82.261 h | samples=824
+Generated  63/140: bearing_wear       | Tf= 74.479 h | samples=746
+Generated  64/140: bearing_wear       | Tf= 60.262 h | samples=604
+Generated  65/140: bearing_wear       | Tf= 48.795 h | samples=489
+Generated  66/140: bearing_wear       | Tf= 58.502 h | samples=587
+Generated  67/140: bearing_wear       | Tf= 68.893 h | samples=690
+Generated  68/140: bearing_wear       | Tf= 73.438 h | samples=736
+Generated  69/140: bearing_wear       | Tf= 54.286 h | samples=544
+Generated  70/140: bearing_wear       | Tf= 74.157 h | samples=743
+Generated  71/140: bearing_wear       | Tf= 74.727 h | samples=749
+Generated  72/140: bearing_wear       | Tf= 64.936 h | samples=651
+Generated  73/140: bearing_wear       | Tf= 69.834 h | samples=700
+Generated  74/140: bearing_wear       | Tf= 47.746 h | samples=479
+Generated  75/140: bearing_wear       | Tf= 79.858 h | samples=800
+Generated  76/140: bearing_wear       | Tf= 53.586 h | samples=537
+Generated  77/140: bearing_wear       | Tf= 47.148 h | samples=473
+Generated  78/140: bearing_wear       | Tf= 59.697 h | samples=598
+Generated  79/140: bearing_wear       | Tf= 74.645 h | samples=748
+Generated  80/140: bearing_wear       | Tf= 46.710 h | samples=469
+Generated  81/140: motor_electrical   | Tf= 69.534 h | samples=697
+Generated  82/140: motor_electrical   | Tf= 62.770 h | samples=629
+Generated  83/140: motor_electrical   | Tf= 60.136 h | samples=603
+Generated  84/140: motor_electrical   | Tf= 59.468 h | samples=596
+Generated  85/140: motor_electrical   | Tf= 51.057 h | samples=512
+Generated  86/140: motor_electrical   | Tf= 46.748 h | samples=469
+Generated  87/140: motor_electrical   | Tf= 79.741 h | samples=799
+Generated  88/140: motor_electrical   | Tf= 73.002 h | samples=732
+Generated  89/140: motor_electrical   | Tf= 48.554 h | samples=487
+Generated  90/140: motor_electrical   | Tf= 51.959 h | samples=521
+Generated  91/140: motor_electrical   | Tf= 88.505 h | samples=887
+Generated  92/140: motor_electrical   | Tf= 80.713 h | samples=809
+Generated  93/140: motor_electrical   | Tf= 73.346 h | samples=735
+Generated  94/140: motor_electrical   | Tf= 50.942 h | samples=511
+Generated  95/140: motor_electrical   | Tf= 83.378 h | samples=835
+Generated  96/140: motor_electrical   | Tf= 72.596 h | samples=727
+Generated  97/140: motor_electrical   | Tf= 89.730 h | samples=899
+Generated  98/140: motor_electrical   | Tf= 58.216 h | samples=584
+Generated  99/140: motor_electrical   | Tf= 60.865 h | samples=610
+Generated 100/140: motor_electrical   | Tf= 46.059 h | samples=462
+Generated 101/140: shaft_degradation  | Tf= 67.974 h | samples=681
+Generated 102/140: shaft_degradation  | Tf= 70.982 h | samples=711
+Generated 103/140: shaft_degradation  | Tf= 87.519 h | samples=877
+Generated 104/140: shaft_degradation  | Tf= 76.757 h | samples=769
+Generated 105/140: shaft_degradation  | Tf= 55.733 h | samples=559
+Generated 106/140: shaft_degradation  | Tf= 83.879 h | samples=840
+Generated 107/140: shaft_degradation  | Tf= 56.931 h | samples=571
+Generated 108/140: shaft_degradation  | Tf= 85.936 h | samples=861
+Generated 109/140: shaft_degradation  | Tf= 64.620 h | samples=648
+Generated 110/140: shaft_degradation  | Tf= 62.764 h | samples=629
+Generated 111/140: shaft_degradation  | Tf= 73.021 h | samples=732
+Generated 112/140: shaft_degradation  | Tf= 85.716 h | samples=859
+Generated 113/140: shaft_degradation  | Tf= 70.161 h | samples=703
+Generated 114/140: shaft_degradation  | Tf= 65.683 h | samples=658
+Generated 115/140: shaft_degradation  | Tf= 67.130 h | samples=673
+Generated 116/140: shaft_degradation  | Tf= 77.859 h | samples=780
+Generated 117/140: shaft_degradation  | Tf= 56.834 h | samples=570
+Generated 118/140: shaft_degradation  | Tf= 69.327 h | samples=695
+Generated 119/140: shaft_degradation  | Tf= 59.021 h | samples=592
+Generated 120/140: shaft_degradation  | Tf= 65.470 h | samples=656
+Generated 121/140: combined           | Tf= 72.366 h | samples=725
+Generated 122/140: combined           | Tf= 60.318 h | samples=605
+Generated 123/140: combined           | Tf= 72.880 h | samples=730
+Generated 124/140: combined           | Tf= 78.580 h | samples=787
+Generated 125/140: combined           | Tf= 60.645 h | samples=608
+Generated 126/140: combined           | Tf= 87.231 h | samples=874
+Generated 127/140: combined           | Tf= 49.790 h | samples=499
+Generated 128/140: combined           | Tf= 82.472 h | samples=826
+Generated 129/140: combined           | Tf= 76.262 h | samples=764
+Generated 130/140: combined           | Tf= 61.637 h | samples=618
+Generated 131/140: combined           | Tf= 84.878 h | samples=850
+Generated 132/140: combined           | Tf= 50.903 h | samples=511
+Generated 133/140: combined           | Tf= 68.940 h | samples=691
+Generated 134/140: combined           | Tf= 75.370 h | samples=755
+Generated 135/140: combined           | Tf= 51.259 h | samples=514
+Generated 136/140: combined           | Tf= 64.590 h | samples=647
+Generated 137/140: combined           | Tf= 78.021 h | samples=782
+Generated 138/140: combined           | Tf= 80.002 h | samples=802
+Generated 139/140: combined           | Tf= 72.569 h | samples=727
+Generated 140/140: combined           | Tf= 56.216 h | samples=564
+Saved: C:\Users\Grace Sax\Downloads\ESP_PdM_Thesis_MATLAB\results\_work\DigitalTwin\ESP_RUL_Full_Dataset_v13.mat
+
+============================================================
+ESP DIGITAL TWIN v13 — FINAL ENGINEERING AUDIT
+============================================================
+Trajectories: 140 | train=98 val=21 test=21 | RUL=120
+Finite=1 | RUL valid=1 | RUL monotonic=1 | D monotonic=1
+Failure endpoints=1 | physical bounds=1 | motor-pump coupling=1
+Torque balance=1 | calibration range=1 | fault observability=1
+Partition disjoint=1 | complete=1 | validation present=1
+STATUS: PASS — dataset accepted for Objectives 1–5.
+           <strong>fault</strong>           <strong>trajectory_id</strong>    <strong>D_start</strong>    <strong>D_end</strong>    <strong>speed_start</strong>    <strong>speed_end</strong>    <strong>flow_start</strong>    <strong>flow_end</strong>     <strong>head_start</strong>    <strong>head_end</strong>    <strong>current_start</strong>    <strong>current_end</strong>    <strong>torque_start</strong>    <strong>torque_end</strong>    <strong>slip_start</strong>    <strong>slip_end</strong>    <strong>phys_delta</strong>
+    <strong>___________________</strong>    <strong>_____________</strong>    <strong>_______</strong>    <strong>_____</strong>    <strong>___________</strong>    <strong>_________</strong>    <strong>__________</strong>    <strong>_________</strong>    <strong>__________</strong>    <strong>________</strong>    <strong>_____________</strong>    <strong>___________</strong>    <strong>____________</strong>    <strong>__________</strong>    <strong>__________</strong>    <strong>________</strong>    <strong>__________</strong>
+
+    "bearing_wear"               61            0         1        290.44        290.17      0.0031085     0.0031084      5.1158        5.086        1.9095          1.9113          1.0575         1.0843       0.017089     0.017585      0.030205
+    "bearing_wear"               62            0         1        290.73        289.61      0.0031493     0.0031432      5.0754       5.0736        1.8957          1.9013          1.0604         1.0868       0.017112     0.017699       0.02885
+    "bearing_wear"               63            0         1        291.48        291.14      0.0031236     0.0031159      5.1153       5.1002        1.8893            1.91          1.0644         1.0869       0.017028     0.017505      0.031629
+    "bearing_wear"               64            0         1        289.56         290.7      0.0031091     0.0031241      5.1265       5.1158        1.9007          1.9122          1.0616          1.084       0.017078      0.01748      0.029661
+    "bearing_wear"               65            0         1        291.37         290.2      0.0031536     0.0031525      5.0513       5.0653        1.8974          1.9106          1.0607         1.0939       0.017114     0.017576      0.028814
+    "bearing_wear"               66            0         1        289.62        288.97      0.0031089     0.0030995      5.1239       5.1016         1.909          1.9064          1.0527         1.0857       0.016992     0.017426      0.028112
+    "bearing_wear"               67            0         1        289.57        290.33      0.0031775     0.0031665      5.0385       5.0755        1.9076          1.9118          1.0676         1.0938       0.017106      0.01763      0.032292
+    "bearing_wear"               68            0         1        290.64        290.65      0.0031635     0.0031576      5.0777       5.0618        1.9032          1.9044          1.0598         1.0913       0.017167     0.017663      0.029636
+    "bearing_wear"               69            0         1        290.67        290.87      0.0031678     0.0031596      5.0445        5.043        1.9012          1.9145          1.0628         1.0924       0.017107     0.017655      0.028316
+    "bearing_wear"               70            0         1        289.66        289.49      0.0031129     0.0031105      5.0661       5.0927        1.8947          1.9123          1.0568         1.0846       0.017067     0.017467      0.029693
+    "bearing_wear"               71            0         1        290.25        289.28      0.0031344     0.0031214      5.0765       5.0825        1.9066          1.9036          1.0623          1.089       0.017099     0.017523      0.030201
+    "bearing_wear"               72            0         1        288.95        290.28      0.0031164     0.0031024      5.0996       5.1038        1.8882          1.9066           1.063         1.0842       0.017057      0.01757      0.031275
+    "bearing_wear"               73            0         1        290.24         290.3      0.0031352     0.0031224      5.0993       5.0901        1.9029          1.9095          1.0573         1.0895       0.017129     0.017526      0.031652
+    "bearing_wear"               74            0         1         289.6        290.57      0.0031291     0.0031054      5.0894       5.1009        1.9025           1.907           1.056         1.0829       0.017128     0.017522      0.031058
+    "bearing_wear"               75            0         1        290.16        291.72      0.0031047     0.0030992      5.1328       5.1306        1.8979          1.9047          1.0603         1.0878       0.017083      0.01753       0.03027
+    "bearing_wear"               76            0         1         290.9        289.89       0.003111     0.0031154      5.1057       5.0905        1.8967          1.9056          1.0587          1.089       0.017091     0.017519      0.030816
+    "bearing_wear"               77            0         1        289.03        290.45      0.0031494     0.0031438      5.0886       5.0629        1.8971          1.8996          1.0661         1.0915       0.017069     0.017553      0.030602
+    "bearing_wear"               78            0         1        290.54        289.93      0.0031131     0.0031243      5.1177       5.0639        1.8995          1.9031          1.0585         1.0834        0.01707     0.017543      0.028032
+    "bearing_wear"               79            0         1        290.34        290.07      0.0031335     0.0031384      5.0819       5.0927        1.9047           1.909          1.0607         1.0893       0.017103     0.017558      0.031474
+    "bearing_wear"               80            0         1        290.23        291.44       0.003136     0.0031491      5.0767       5.0933         1.898          1.9061          1.0603         1.0904       0.017122     0.017571        0.0313
+    "combined"                  121            0         1        289.98        290.97      0.0031134     0.0019282      5.1182       4.9351        1.8918          2.1353          1.0565        0.76609       0.017173     0.015302       0.17076
+    "combined"                  122            0         1        289.39        290.28      0.0031475     0.0019592      5.0845       4.8919        1.9025          2.1338          1.0612        0.76801       0.017058     0.015443       0.16446
+    "combined"                  123            0         1        289.83        291.06      0.0031579     0.0019707      5.0469       4.8842        1.9052          2.1388          1.0647        0.77665       0.017188     0.015536       0.15855
+    "combined"                  124            0         1        289.68        292.28      0.0031626     0.0019697      5.0505       4.8836        1.9006          2.1319           1.062        0.77186       0.017102     0.015451       0.16267
+    "combined"                  125            0         1        290.22        291.88       0.003109     0.0019237      5.1231       4.9088        1.8981          2.1255          1.0557        0.76749       0.017034     0.015336       0.15622
+    "combined"                  126            0         1        290.17        291.79      0.0031671     0.0019652      5.0631        4.901        1.9096          2.1361          1.0664        0.77276       0.017138     0.015515       0.15558
+    "combined"                  127            0         1         289.7           291      0.0031242     0.0019262      5.1077       4.9421        1.9072          2.1332          1.0586        0.76906       0.017027     0.015349       0.15374
+    "combined"                  128            0         1        289.11        291.46      0.0031482     0.0019668      5.0802       4.8991        1.9055          2.1272          1.0643        0.77348       0.017118     0.015469        0.1527
+    "combined"                  129            0         1        290.97        290.21      0.0031185      0.001926      5.1233       4.8975        1.9048          2.1399          1.0598        0.76697       0.016999     0.015346        0.1691
+    "combined"                  130            0         1        290.53        291.09      0.0031654     0.0019432      5.0716       4.9076        1.8988          2.1315          1.0612        0.77288       0.017172     0.015444       0.16982
+    "combined"                  131            0         1        289.61        291.47      0.0031284     0.0019252      5.0902       4.9184        1.8894          2.1263          1.0592        0.76288       0.017092     0.015387       0.16451
+    "combined"                  132            0         1        290.75        288.94      0.0031165     0.0019253      5.0914       4.8911        1.8954          2.1404          1.0597        0.76811        0.01706     0.015354       0.15137
+    "combined"                  133            0         1        290.38        291.95       0.003124     0.0019447      5.0815       4.8995        1.9041          2.1359          1.0599        0.76396       0.017041     0.015456       0.15045
+    "combined"                  134            0         1           290         290.7      0.0031293     0.0019401      5.1039       4.9094        1.9017          2.1329          1.0555        0.77167       0.017017     0.015442        0.1716
+    "combined"                  135            0         1        289.59        290.56      0.0030996     0.0019235      5.1182        4.916        1.8924          2.1205          1.0579        0.76511       0.016956     0.015346       0.16614
+    "combined"                  136            0         1        290.85        289.62      0.0031532     0.0019545      5.0854       4.8914        1.8938          2.1426          1.0639        0.76877       0.017091     0.015432       0.15228
+    "combined"                  137            0         1        291.64        290.89      0.0031064     0.0019159      5.1207       4.9166        1.9058          2.1259          1.0523        0.76463       0.016964     0.015368       0.17382
+    "combined"                  138            0         1        290.29        290.56      0.0031428     0.0019441       5.063       4.8861        1.9067          2.1253          1.0616        0.76737       0.017108     0.015446       0.15104
+    "combined"                  139            0         1        290.73        289.77      0.0031453     0.0019437      5.0931       4.8771        1.8913          2.1396           1.061        0.77044       0.017116     0.015439       0.15498
+    "combined"                  140            0         1        290.07        290.98      0.0031425     0.0019624      5.0759       4.8893        1.8967          2.1298          1.0656        0.76873       0.017061     0.015514       0.15902
+    "healthy"                     1            0         0        290.55        290.38      0.0031134     0.0031233      5.1071       5.0987        1.8912          1.8951           1.059          1.065       0.017079      0.01702    0.00047484
+    "healthy"                     2            0         0        290.41        290.03      0.0030987     0.0031182       5.134       5.1161        1.9044          1.8886          1.0585         1.0564       0.017032     0.017096     0.0021931
+    "healthy"                     3            0         0        289.04        289.77      0.0031447     0.0031455      5.0965       5.0676        1.9062          1.9126          1.0671         1.0631       0.017183     0.017091    0.00068922
+    "healthy"                     4            0         0        290.33        290.61      0.0031396     0.0031548      5.0866       5.0972        1.9083          1.8971          1.0589         1.0602       0.017117     0.017054     0.0022653
+    "healthy"                     5            0         0        290.25        290.05      0.0031598     0.0031548      5.0717       5.0852         1.901          1.9051          1.0661         1.0635       0.017077     0.017129     0.0013978
+    "healthy"                     6            0         0        291.06        290.18      0.0031108     0.0031171      5.1101       5.1153        1.9054          1.8983          1.0585         1.0509       0.017046     0.017001    0.00069266
+    "healthy"                     7            0         0        290.15        290.51      0.0031594     0.0031645      5.0534        5.084        1.9039          1.9111          1.0592         1.0621       0.017252     0.017115      0.001508
+    "healthy"                     8            0         0        290.28         290.2       0.003109     0.0031192      5.0831       5.1022         1.897          1.9074          1.0591         1.0572       0.017045     0.017013    0.00056838
+    "healthy"                     9            0         0        289.39        289.57      0.0031872     0.0031806      5.0725         5.06        1.8903           1.902          1.0669         1.0665       0.017092     0.017207    0.00043629
+    "healthy"                    10            0         0        289.53        290.78      0.0031505     0.0031478       5.075       5.0764        1.9034          1.9042          1.0624         1.0575       0.017103     0.017089    0.00052845
+    "healthy"                    11            0         0        290.48         290.8      0.0031378     0.0031282      5.0859       5.0733        1.8994           1.893          1.0593         1.0596       0.017103     0.017095    0.00058597
+    "healthy"                    12            0         0        290.65        290.55      0.0031039     0.0031232       5.145       5.0951        1.9005          1.9025          1.0572         1.0626       0.017059     0.017046    0.00061013
+    "healthy"                    13            0         0        290.37        289.36      0.0031128     0.0031198      5.1052       5.1303        1.8964          1.8934           1.057         1.0561       0.017072     0.017018     0.0024694
+    "healthy"                    14            0         0        290.93        291.23      0.0031144     0.0031208      5.1004       5.1274         1.894          1.8914          1.0598         1.0606       0.017025     0.017007     0.0022035
+    "healthy"                    15            0         0        289.43        290.27      0.0031738     0.0031787      5.0529       5.0507        1.8987          1.8992          1.0619         1.0635       0.017137     0.017203     0.0005629
+    "healthy"                    16            0         0        290.99        292.04      0.0031216     0.0031205      5.1131       5.1087        1.9037          1.9028          1.0595         1.0572       0.017041     0.017092    0.00056655
+    "healthy"                    17            0         0         291.2        290.64      0.0030987     0.0031186      5.1049       5.1463        1.9018          1.8984          1.0577         1.0552       0.016926     0.017025     0.0010196
+    "healthy"                    18            0         0        290.15        290.78       0.003101     0.0031094      5.1186       5.1152        1.8966          1.8908          1.0542         1.0604       0.016996     0.017062     0.0022971
+    "healthy"                    19            0         0        290.87        289.14      0.0031131     0.0031235      5.0856        5.106        1.9116          1.8973          1.0557         1.0549       0.017044      0.01698     0.0018882
+    "healthy"                    20            0         0        290.72        289.41       0.003178     0.0031741       5.059       5.0526        1.8978          1.9101          1.0648         1.0647       0.017141      0.01721    0.00062338
+    "motor_electrical"           81            0         1        290.01        286.01      0.0031261     0.0030828      5.1071       4.9368        1.9021          2.5775          1.0585         1.1999        0.01703     0.030971       0.34736
+    "motor_electrical"           82            0         1        291.09        286.74      0.0031647     0.0030937      5.0556       4.9363        1.8986           2.585          1.0638         1.1952       0.017136     0.031233       0.30516
+    "motor_electrical"           83            0         1        289.63        286.63      0.0031654     0.0031225      5.0736       4.9407        1.8925           2.581          1.0626         1.2055       0.017108     0.031329       0.34925
+    "motor_electrical"           84            0         1        288.74        286.74      0.0031493     0.0030872      5.1003       4.9375        1.9041          2.5692          1.0589         1.2008       0.017111     0.031124       0.31552
+    "motor_electrical"           85            0         1        290.47        285.42       0.003151     0.0030912      5.0605       4.9311         1.904          2.5743          1.0682         1.2011        0.01711     0.030988       0.29631
+    "motor_electrical"           86            0         1        289.98        287.17       0.003157     0.0031134      5.0833       4.9408        1.9032          2.5819          1.0628         1.2004       0.017045     0.031179       0.31844
+    "motor_electrical"           87            0         1        291.81        286.79      0.0031092     0.0030647      5.1125       4.9486        1.8972          2.5726          1.0552         1.2036       0.016987     0.030973       0.32036
+    "motor_electrical"           88            0         1        290.94        285.59      0.0031637      0.003139      5.0641       4.9158        1.8989           2.571          1.0644         1.2065       0.017129     0.031304       0.30826
+    "motor_electrical"           89            0         1        290.62         286.8      0.0031119     0.0030558      5.1069       4.9744        1.9145          2.5737          1.0544         1.1953       0.017015        0.031       0.32862
+    "motor_electrical"           90            0         1        291.14        285.92       0.003156     0.0031102      5.0958       4.9111        1.9132          2.5714          1.0585         1.2027       0.017222     0.031334       0.29307
+    "motor_electrical"           91            0         1        291.02        286.38      0.0031127     0.0030774      5.1158       4.9773        1.9045          2.5843          1.0593         1.1986       0.017061     0.031027       0.36112
+    "motor_electrical"           92            0         1        291.08        285.18      0.0031813     0.0031364      5.0559       4.9302        1.9007          2.5823          1.0648         1.2059       0.017208     0.031257       0.34499
+    "motor_electrical"           93            0         1        290.31        285.43      0.0031605     0.0031141      5.0858       4.9284        1.9033          2.5739          1.0611         1.2116       0.017119     0.031139       0.34572
+    "motor_electrical"           94            0         1        290.67        286.54      0.0031384     0.0030856      5.0978       4.9557        1.8957          2.5779          1.0553         1.1954       0.017091      0.03102       0.31441
+    "motor_electrical"           95            0         1        290.01        285.81      0.0031064     0.0030731      5.1228       4.9604        1.8917          2.5755          1.0544         1.1939       0.017081      0.03105       0.31738
+    "motor_electrical"           96            0         1        290.38        285.96       0.003133     0.0030845      5.0833       4.9413        1.8965          2.5851          1.0635         1.1953       0.017148     0.031139       0.32369
+    "motor_electrical"           97            0         1        291.11        285.53      0.0031687     0.0031256      5.0638       4.9102        1.9104          2.5634           1.065          1.199       0.017095     0.031254       0.34556
+    "motor_electrical"           98            0         1        289.26        286.16      0.0031591     0.0031277      5.0522       4.9425        1.8957          2.5863          1.0637         1.2056        0.01712     0.031078       0.31013
+    "motor_electrical"           99            0         1        290.87        287.25      0.0031099     0.0030706      5.1169       4.9522        1.8927           2.578          1.0574          1.195       0.016913     0.031026       0.31805
+    "motor_electrical"          100            0         1        290.02        286.51      0.0031296     0.0030769       5.101       4.9507        1.8986           2.573          1.0585         1.1948       0.017079     0.031041        0.3183
+    "pump_wear"                  21            0         1        288.94        289.73      0.0031246     0.0027712      5.0859       4.0359        1.9033          1.9263          1.0612        0.96499       0.017076     0.015541       0.50723
+    "pump_wear"                  22            0         1        290.01        291.05      0.0031085     0.0027599      5.1238       4.0517        1.9032          1.9351          1.0544        0.96568       0.017002     0.015477       0.52379
+    "pump_wear"                  23            0         1         290.1        290.18      0.0031484     0.0027955      5.0894       4.0408        1.9067          1.9242          1.0561        0.96948       0.017086      0.01556       0.53209
+    "pump_wear"                  24            0         1        291.72        290.72      0.0031446     0.0027816      5.0754       4.0564        1.9027          1.9283          1.0665        0.96968       0.017057     0.015557       0.49128
+    "pump_wear"                  25            0         1        290.17        290.39      0.0031217      0.002764      5.1087       4.0397        1.8971           1.935          1.0651        0.96816       0.017094     0.015464       0.54224
+    "pump_wear"                  26            0         1        291.23        291.61      0.0031154      0.002767      5.0983       4.0649        1.8987          1.9303          1.0588        0.96536       0.016992     0.015534       0.52275
+    "pump_wear"                  27            0         1        290.49        291.23      0.0031635     0.0028164      5.0601        4.021        1.9051          1.9372          1.0646        0.97557       0.017158     0.015613       0.48062
+    "pump_wear"                  28            0         1        290.44        290.18      0.0031116     0.0027634      5.1006       4.0404        1.8912          1.9307            1.06        0.96652       0.017047     0.015495       0.54154
+    "pump_wear"                  29            0         1        289.17        290.98       0.003153      0.002795      5.0798       4.0251         1.903          1.9312           1.064        0.96966       0.017113      0.01551       0.47342
+    "pump_wear"                  30            0         1        289.65        290.07      0.0031011     0.0027608      5.0955       4.0611        1.8894          1.9342          1.0592        0.96554       0.016988      0.01549       0.55125
+    "pump_wear"                  31            0         1        289.32        291.16      0.0030901     0.0027473      5.1166       4.0444        1.9003          1.9347          1.0575          0.966        0.01699      0.01543       0.55707
+    "pump_wear"                  32            0         1        290.63         289.6       0.003161     0.0028055      5.0638       4.0043        1.8918          1.9251          1.0635         0.9715       0.017185     0.015633       0.51474
+    "pump_wear"                  33            0         1        291.02        291.44      0.0031026     0.0027671      5.1155       4.0642        1.8962          1.9373          1.0581         0.9677       0.017031      0.01552       0.55455
+    "pump_wear"                  34            0         1        289.65        289.91      0.0031056     0.0027689      5.1146       4.0585        1.8978          1.9216          1.0557        0.96779        0.01706     0.015505       0.47351
+    "pump_wear"                  35            0         1         289.1        290.89      0.0031493     0.0028006      5.0747        4.028        1.9059           1.934          1.0668        0.97466       0.017158     0.015587       0.49292
+    "pump_wear"                  36            0         1        290.99        291.01      0.0031117     0.0027561      5.1154       4.0568        1.8985          1.9294           1.058        0.96919       0.017049     0.015499       0.50155
+    "pump_wear"                  37            0         1        290.92        291.66      0.0031285     0.0027735      5.1114       4.0248        1.9037          1.9329           1.064         0.9692        0.01707     0.015552       0.45873
+    "pump_wear"                  38            0         1        290.81        291.82      0.0031127      0.002754      5.1275       4.0611         1.901          1.9311          1.0596        0.96466       0.017007     0.015443       0.53414
+    "pump_wear"                  39            0         1        290.85        289.47      0.0031374     0.0027843      5.1105       4.0442        1.8992          1.9269           1.063        0.96693       0.017054     0.015607       0.50168
+    "pump_wear"                  40            0         1        291.75         290.9      0.0031064     0.0027532      5.1126       4.0591        1.9119          1.9256          1.0546        0.96716       0.017091     0.015519        0.5525
+    "scaling"                    41            0         1        290.62         291.1       0.003109     0.0018144      5.1071       6.0858        1.8941          1.8668          1.0553        0.82296          0.017     0.013136       0.60584
+    "scaling"                    42            0         1         291.5        292.12      0.0031121     0.0018204      5.1298       6.0679         1.913          1.8634          1.0527        0.82389        0.01706     0.013211       0.61427
+    "scaling"                    43            0         1        290.95        290.31      0.0031415     0.0018431      5.0901       6.0652        1.8993          1.8729          1.0589        0.83098       0.017115      0.01327       0.66993
+    "scaling"                    44            0         1        290.84        290.53      0.0031259     0.0018158      5.0919       6.0585        1.9005          1.8618          1.0588        0.82355       0.017023     0.013123       0.61232
+    "scaling"                    45            0         1        291.02         291.3      0.0031574     0.0018499      5.0842       6.0535        1.9064          1.8653          1.0592        0.83079       0.017173     0.013287       0.62746
+    "scaling"                    46            0         1        291.93        292.24      0.0031684     0.0018541      5.0755       6.0866        1.8931          1.8639           1.062        0.83026       0.017187     0.013261       0.64613
+    "scaling"                    47            0         1        290.55         292.2      0.0031689     0.0018539      5.0707       6.0523        1.9038          1.8688           1.062        0.83009       0.017158     0.013385       0.64045
+    "scaling"                    48            0         1         291.8         291.3      0.0031331     0.0018383      5.0953       6.0844        1.8964           1.858           1.059        0.82856        0.01704     0.013199       0.60772
+    "scaling"                    49            0         1        289.53        291.97      0.0031533     0.0018443      5.0747       6.0406        1.9015          1.8636          1.0622        0.82741       0.017129     0.013304       0.65175
+    "scaling"                    50            0         1        290.22        291.54      0.0031165     0.0018228      5.1275       6.0776        1.8968          1.8551          1.0583         0.8232       0.017101     0.013152       0.62016
+    "scaling"                    51            0         1         290.9        291.02      0.0031782     0.0018626      5.0594        6.057        1.9005          1.8717          1.0629        0.83568       0.017188      0.01333       0.67232
+    "scaling"                    52            0         1        290.52        291.91      0.0031691     0.0018578      5.0703       6.0788        1.9003          1.8603          1.0642          0.832       0.017115     0.013272       0.68098
+    "scaling"                    53            0         1         290.6        290.25      0.0031301     0.0018271      5.0932       6.0944        1.8966          1.8586          1.0592        0.82587       0.017071     0.013192       0.63236
+    "scaling"                    54            0         1         290.1        291.51      0.0031037     0.0018343      5.1111       6.0588        1.9032          1.8539          1.0655        0.82697        0.01703     0.013115       0.61491
+    "scaling"                    55            0         1        290.63           291      0.0031107     0.0018231      5.1091       6.0787        1.9031          1.8675          1.0603        0.82502       0.017046     0.013241       0.64078
+    "scaling"                    56            0         1        290.21        291.62      0.0031437     0.0018341      5.0963       6.0708        1.8939          1.8614          1.0635        0.82582       0.017096     0.013289        0.6155
+    "scaling"                    57            0         1        289.79         292.7      0.0031488     0.0018433      5.0713       6.0824         1.905          1.8573          1.0653        0.82907       0.017129     0.013274        0.6585
+    "scaling"                    58            0         1        290.44        291.11      0.0031346     0.0018263      5.0936        6.074        1.8977          1.8575          1.0592        0.83254        0.01707     0.013239       0.66844
+    "scaling"                    59            0         1        290.22        291.82      0.0031491     0.0018418      5.0966       6.0871        1.8957          1.8567          1.0652        0.82878       0.017172      0.01325       0.65054
+    "scaling"                    60            0         1        291.03        291.24      0.0031255     0.0018169      5.0854       6.0841        1.9057          1.8559          1.0605        0.82412       0.017083     0.013235       0.58108
+    "shaft_degradation"         101            0         1         289.5         290.1      0.0031668     0.0031713      5.0781        5.073        1.9071           1.899          1.0603         1.0619       0.017199     0.017152      0.025748
+    "shaft_degradation"         102            0         1        289.65        291.23      0.0031227     0.0031339      5.0979       5.0889        1.9021          1.8958          1.0576         1.0616       0.017027     0.017169      0.025186
+    "shaft_degradation"         103            0         1        288.95        290.27      0.0031643     0.0031682      5.0732       5.0709        1.8973          1.8997          1.0637         1.0635       0.017138     0.017132      0.023917
+    "shaft_degradation"         104            0         1        290.65        290.95       0.003155     0.0031577      5.0548       5.0969        1.9054          1.9033          1.0596         1.0633       0.017111     0.017079      0.023714
+    "shaft_degradation"         105            0         1        290.17        289.14      0.0031077     0.0031044      5.1196       5.1079        1.9033          1.8978          1.0578         1.0596       0.017078     0.016961       0.02269
+    "shaft_degradation"         106            0         1        289.43        290.22      0.0031554     0.0031419      5.0758       5.0853        1.9056          1.8972          1.0658         1.0611       0.017091     0.017208       0.02479
+    "shaft_degradation"         107            0         1        290.04        289.92      0.0031226     0.0031296      5.1056       5.0616        1.8997          1.8997          1.0583           1.06       0.017082     0.017073      0.025639
+    "shaft_degradation"         108            0         1         290.2        289.56       0.003148     0.0031502       5.081       5.0888        1.8993          1.9066          1.0642         1.0646       0.017071     0.017041      0.026515
+    "shaft_degradation"         109            0         1        290.61        290.14      0.0031007        0.0031      5.1318       5.1165        1.8979          1.8945          1.0594         1.0609       0.016975     0.016946      0.026028
+    "shaft_degradation"         110            0         1         290.8        291.08      0.0031769     0.0031842      5.0641       5.0713        1.8997          1.8982          1.0666          1.068       0.017161     0.017093      0.026247
+    "shaft_degradation"         111            0         1        289.49        289.69      0.0031394     0.0031388      5.0779       5.0756        1.9026          1.9017          1.0617         1.0634       0.017121     0.017098      0.023729
+    "shaft_degradation"         112            0         1        290.24        289.37      0.0031118     0.0031027      5.1134       5.0953        1.9026          1.9021          1.0573          1.059       0.017134     0.016999      0.026747
+    "shaft_degradation"         113            0         1        291.95        291.05      0.0031164     0.0031081      5.0948        5.142         1.898          1.8989          1.0593         1.0593       0.017009     0.017049       0.02427
+    "shaft_degradation"         114            0         1        291.24        289.89      0.0031328     0.0031264      5.0929        5.096        1.9008          1.8961          1.0577         1.0582       0.017049     0.017106      0.026568
+    "shaft_degradation"         115            0         1        289.41        290.04      0.0031246      0.003113      5.1002       5.0842        1.9014          1.9044          1.0538         1.0601        0.01708     0.017179      0.022832
+    "shaft_degradation"         116            0         1         290.5        290.29      0.0031224      0.003112      5.0957       5.0988        1.8979           1.895          1.0623         1.0595       0.017021     0.017053      0.025258
+    "shaft_degradation"         117            0         1        289.66        291.51      0.0031071     0.0031114       5.137       5.1135        1.8983          1.8979          1.0573         1.0562       0.017016     0.017002      0.024713
+    "shaft_degradation"         118            0         1        289.38        290.33      0.0031706     0.0031742      5.0521       5.0748        1.9076          1.9004          1.0634          1.065       0.017123     0.017136      0.023261
+    "shaft_degradation"         119            0         1        291.01        290.27       0.003166      0.003162      5.0723       5.0878        1.8971          1.8981          1.0617         1.0665       0.017198     0.017166      0.027155
+    "shaft_degradation"         120            0         1        289.23        290.73      0.0031419     0.0031422      5.0897       5.0758        1.9042             1.9          1.0583         1.0629       0.017114     0.017122      0.024156
+
+Stage DigitalTwin finished in 7.5 min.
+
+#################### STAGE: DigitalTwin ####################
+Frequency-command correction: 0 (0 = thesis dataset)
+=== ESP DIGITAL TWIN v13 PILOT DATASET ===
+Scenarios: 7 | trajectories/scenario: 3 | total: 21
+Generated   1/ 21: healthy            | Tf= 90.000 h | samples=901
+<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\optimfun\optimfun\fminbnd.m',404,1)">404 </a>        print = print > 1; % Convert to logical; only print msg if not 'off' or 'notify'
+
+#################### STAGE: DigitalTwin ####################
+Frequency-command correction: 0 (0 = thesis dataset)
+=== ESP DIGITAL TWIN v13 PILOT DATASET ===
+Scenarios: 7 | trajectories/scenario: 3 | total: 21
+Generated   1/ 21: healthy            | Tf= 90.000 h | samples=901
+Generated   2/ 21: healthy            | Tf= 90.000 h | samples=901
+Generated   3/ 21: healthy            | Tf= 90.000 h | samples=901
+Generated   4/ 21: pump_wear          | Tf= 64.399 h | samples=645
+Generated   5/ 21: pump_wear          | Tf= 52.063 h | samples=522
+Generated   6/ 21: pump_wear          | Tf= 83.529 h | samples=837
+Generated   7/ 21: scaling            | Tf= 48.187 h | samples=483
+Generated   8/ 21: scaling            | Tf= 58.887 h | samples=590
+Generated   9/ 21: scaling            | Tf= 71.233 h | samples=714
+Generated  10/ 21: bearing_wear       | Tf= 77.649 h | samples=778
+Generated  11/ 21: bearing_wear       | Tf= 71.514 h | samples=717
+Generated  12/ 21: bearing_wear       | Tf= 77.494 h | samples=776
+Generated  13/ 21: motor_electrical   | Tf= 57.967 h | samples=581
+Generated  14/ 21: motor_electrical   | Tf= 83.861 h | samples=840
+Generated  15/ 21: motor_electrical   | Tf= 53.465 h | samples=536
+Generated  16/ 21: shaft_degradation  | Tf= 69.586 h | samples=697
+Generated  17/ 21: shaft_degradation  | Tf= 78.719 h | samples=789
+Generated  18/ 21: shaft_degradation  | Tf= 61.783 h | samples=619
+Generated  19/ 21: combined           | Tf= 75.650 h | samples=758
+Generated  20/ 21: combined           | Tf= 84.749 h | samples=849
+Generated  21/ 21: combined           | Tf= 58.802 h | samples=590
+Saved: C:\Users\Grace Sax\Downloads\ESP_PdM_Framework_v20\results\_work\DigitalTwin\ESP_RUL_Pilot_Dataset_v13.mat
+
+============================================================
+ESP DIGITAL TWIN v13 — FINAL ENGINEERING AUDIT
+============================================================
+Trajectories: 21 | train=7 val=7 test=7 | RUL=18
+Finite=1 | RUL valid=1 | RUL monotonic=1 | D monotonic=1
+Failure endpoints=1 | physical bounds=1 | motor-pump coupling=1
+Torque balance=1 | calibration range=1 | fault observability=1
+Partition disjoint=1 | complete=1 | validation present=1
+STATUS: PASS — dataset accepted for Objectives 1–5.
+=== ESP DIGITAL TWIN v13 FULL DATASET ===
+Scenarios: 7 | trajectories/scenario: 20 | total: 140
+Generated   1/140: healthy            | Tf= 90.000 h | samples=901
+Generated   2/140: healthy            | Tf= 90.000 h | samples=901
+Generated   3/140: healthy            | Tf= 90.000 h | samples=901
+Generated   4/140: healthy            | Tf= 90.000 h | samples=901
+Generated   5/140: healthy            | Tf= 90.000 h | samples=901
+Generated   6/140: healthy            | Tf= 90.000 h | samples=901
+Generated   7/140: healthy            | Tf= 90.000 h | samples=901
+Generated   8/140: healthy            | Tf= 90.000 h | samples=901
+Generated   9/140: healthy            | Tf= 90.000 h | samples=901
+Generated  10/140: healthy            | Tf= 90.000 h | samples=901
+Generated  11/140: healthy            | Tf= 90.000 h | samples=901
+Generated  12/140: healthy            | Tf= 90.000 h | samples=901
+Generated  13/140: healthy            | Tf= 90.000 h | samples=901
+Generated  14/140: healthy            | Tf= 90.000 h | samples=901
+Generated  15/140: healthy            | Tf= 90.000 h | samples=901
+Generated  16/140: healthy            | Tf= 90.000 h | samples=901
+Generated  17/140: healthy            | Tf= 90.000 h | samples=901
+Generated  18/140: healthy            | Tf= 90.000 h | samples=901
+Generated  19/140: healthy            | Tf= 90.000 h | samples=901
+Generated  20/140: healthy            | Tf= 90.000 h | samples=901
+Generated  21/140: pump_wear          | Tf= 71.632 h | samples=718
+Generated  22/140: pump_wear          | Tf= 56.745 h | samples=569
+Generated  23/140: pump_wear          | Tf= 54.106 h | samples=543
+Generated  24/140: pump_wear          | Tf= 82.850 h | samples=830
+Generated  25/140: pump_wear          | Tf= 65.215 h | samples=654
+Generated  26/140: pump_wear          | Tf= 75.863 h | samples=760
+Generated  27/140: pump_wear          | Tf= 75.665 h | samples=758
+Generated  28/140: pump_wear          | Tf= 89.616 h | samples=898
+Generated  29/140: pump_wear          | Tf= 54.074 h | samples=542
+Generated  30/140: pump_wear          | Tf= 72.673 h | samples=728
+Generated  31/140: pump_wear          | Tf= 67.240 h | samples=674
+Generated  32/140: pump_wear          | Tf= 72.180 h | samples=723
+Generated  33/140: pump_wear          | Tf= 81.951 h | samples=821
+Generated  34/140: pump_wear          | Tf= 60.851 h | samples=610
+Generated  35/140: pump_wear          | Tf= 79.400 h | samples=795
+Generated  36/140: pump_wear          | Tf= 59.791 h | samples=599
+Generated  37/140: pump_wear          | Tf= 54.916 h | samples=551
+Generated  38/140: pump_wear          | Tf= 50.763 h | samples=509
+Generated  39/140: pump_wear          | Tf= 71.959 h | samples=721
+Generated  40/140: pump_wear          | Tf= 78.614 h | samples=788
+Generated  41/140: scaling            | Tf= 80.752 h | samples=809
+Generated  42/140: scaling            | Tf= 81.936 h | samples=821
+Generated  43/140: scaling            | Tf= 77.334 h | samples=775
+Generated  44/140: scaling            | Tf= 49.040 h | samples=492
+Generated  45/140: scaling            | Tf= 82.934 h | samples=831
+Generated  46/140: scaling            | Tf= 70.992 h | samples=711
+Generated  47/140: scaling            | Tf= 52.176 h | samples=523
+Generated  48/140: scaling            | Tf= 66.739 h | samples=669
+Generated  49/140: scaling            | Tf= 64.098 h | samples=642
+Generated  50/140: scaling            | Tf= 50.081 h | samples=502
+Generated  51/140: scaling            | Tf= 88.276 h | samples=884
+Generated  52/140: scaling            | Tf= 58.566 h | samples=587
+Generated  53/140: scaling            | Tf= 87.201 h | samples=874
+Generated  54/140: scaling            | Tf= 52.950 h | samples=531
+Generated  55/140: scaling            | Tf= 63.683 h | samples=638
+Generated  56/140: scaling            | Tf= 76.244 h | samples=764
+Generated  57/140: scaling            | Tf= 65.298 h | samples=654
+Generated  58/140: scaling            | Tf= 85.328 h | samples=855
+Generated  59/140: scaling            | Tf= 61.765 h | samples=619
+Generated  60/140: scaling            | Tf= 56.208 h | samples=564
+Generated  61/140: bearing_wear       | Tf= 79.459 h | samples=796
+Generated  62/140: bearing_wear       | Tf= 82.261 h | samples=824
+Generated  63/140: bearing_wear       | Tf= 74.479 h | samples=746
+Generated  64/140: bearing_wear       | Tf= 60.262 h | samples=604
+Generated  65/140: bearing_wear       | Tf= 48.795 h | samples=489
+Generated  66/140: bearing_wear       | Tf= 58.502 h | samples=587
+Generated  67/140: bearing_wear       | Tf= 68.893 h | samples=690
+Generated  68/140: bearing_wear       | Tf= 73.438 h | samples=736
+Generated  69/140: bearing_wear       | Tf= 54.286 h | samples=544
+Generated  70/140: bearing_wear       | Tf= 74.157 h | samples=743
+Generated  71/140: bearing_wear       | Tf= 74.727 h | samples=749
+Generated  72/140: bearing_wear       | Tf= 64.936 h | samples=651
+Generated  73/140: bearing_wear       | Tf= 69.834 h | samples=700
+Generated  74/140: bearing_wear       | Tf= 47.746 h | samples=479
+Generated  75/140: bearing_wear       | Tf= 79.858 h | samples=800
+Generated  76/140: bearing_wear       | Tf= 53.586 h | samples=537
+Generated  77/140: bearing_wear       | Tf= 47.148 h | samples=473
+Generated  78/140: bearing_wear       | Tf= 59.697 h | samples=598
+Generated  79/140: bearing_wear       | Tf= 74.645 h | samples=748
+Generated  80/140: bearing_wear       | Tf= 46.710 h | samples=469
+Generated  81/140: motor_electrical   | Tf= 69.534 h | samples=697
+Generated  82/140: motor_electrical   | Tf= 62.770 h | samples=629
+Generated  83/140: motor_electrical   | Tf= 60.136 h | samples=603
+Generated  84/140: motor_electrical   | Tf= 59.468 h | samples=596
+Generated  85/140: motor_electrical   | Tf= 51.057 h | samples=512
+Generated  86/140: motor_electrical   | Tf= 46.748 h | samples=469
+Generated  87/140: motor_electrical   | Tf= 79.741 h | samples=799
+Generated  88/140: motor_electrical   | Tf= 73.002 h | samples=732
+Generated  89/140: motor_electrical   | Tf= 48.554 h | samples=487
+Generated  90/140: motor_electrical   | Tf= 51.959 h | samples=521
+Generated  91/140: motor_electrical   | Tf= 88.505 h | samples=887
+Generated  92/140: motor_electrical   | Tf= 80.713 h | samples=809
+Generated  93/140: motor_electrical   | Tf= 73.346 h | samples=735
+Generated  94/140: motor_electrical   | Tf= 50.942 h | samples=511
+Generated  95/140: motor_electrical   | Tf= 83.378 h | samples=835
+Generated  96/140: motor_electrical   | Tf= 72.596 h | samples=727
+Generated  97/140: motor_electrical   | Tf= 89.730 h | samples=899
+Generated  98/140: motor_electrical   | Tf= 58.216 h | samples=584
+Generated  99/140: motor_electrical   | Tf= 60.865 h | samples=610
+Generated 100/140: motor_electrical   | Tf= 46.059 h | samples=462
+Generated 101/140: shaft_degradation  | Tf= 67.974 h | samples=681
+Generated 102/140: shaft_degradation  | Tf= 70.982 h | samples=711
+Generated 103/140: shaft_degradation  | Tf= 87.519 h | samples=877
+Generated 104/140: shaft_degradation  | Tf= 76.757 h | samples=769
+Generated 105/140: shaft_degradation  | Tf= 55.733 h | samples=559
+Generated 106/140: shaft_degradation  | Tf= 83.879 h | samples=840
+Generated 107/140: shaft_degradation  | Tf= 56.931 h | samples=571
+Generated 108/140: shaft_degradation  | Tf= 85.936 h | samples=861
+Generated 109/140: shaft_degradation  | Tf= 64.620 h | samples=648
+Generated 110/140: shaft_degradation  | Tf= 62.764 h | samples=629
+Generated 111/140: shaft_degradation  | Tf= 73.021 h | samples=732
+Generated 112/140: shaft_degradation  | Tf= 85.716 h | samples=859
+Generated 113/140: shaft_degradation  | Tf= 70.161 h | samples=703
+Generated 114/140: shaft_degradation  | Tf= 65.683 h | samples=658
+Generated 115/140: shaft_degradation  | Tf= 67.130 h | samples=673
+Generated 116/140: shaft_degradation  | Tf= 77.859 h | samples=780
+Generated 117/140: shaft_degradation  | Tf= 56.834 h | samples=570
+Generated 118/140: shaft_degradation  | Tf= 69.327 h | samples=695
+Generated 119/140: shaft_degradation  | Tf= 59.021 h | samples=592
+Generated 120/140: shaft_degradation  | Tf= 65.470 h | samples=656
+Generated 121/140: combined           | Tf= 72.366 h | samples=725
+Generated 122/140: combined           | Tf= 60.318 h | samples=605
+Generated 123/140: combined           | Tf= 72.880 h | samples=730
+Generated 124/140: combined           | Tf= 78.580 h | samples=787
+Generated 125/140: combined           | Tf= 60.645 h | samples=608
+Generated 126/140: combined           | Tf= 87.231 h | samples=874
+Generated 127/140: combined           | Tf= 49.790 h | samples=499
+Generated 128/140: combined           | Tf= 82.472 h | samples=826
+Generated 129/140: combined           | Tf= 76.262 h | samples=764
+Generated 130/140: combined           | Tf= 61.637 h | samples=618
+Generated 131/140: combined           | Tf= 84.878 h | samples=850
+Generated 132/140: combined           | Tf= 50.903 h | samples=511
+Generated 133/140: combined           | Tf= 68.940 h | samples=691
+Generated 134/140: combined           | Tf= 75.370 h | samples=755
+Generated 135/140: combined           | Tf= 51.259 h | samples=514
+Generated 136/140: combined           | Tf= 64.590 h | samples=647
+Generated 137/140: combined           | Tf= 78.021 h | samples=782
+Generated 138/140: combined           | Tf= 80.002 h | samples=802
+Generated 139/140: combined           | Tf= 72.569 h | samples=727
+Generated 140/140: combined           | Tf= 56.216 h | samples=564
+Saved: C:\Users\Grace Sax\Downloads\ESP_PdM_Framework_v20\results\_work\DigitalTwin\ESP_RUL_Full_Dataset_v13.mat
+
+============================================================
+ESP DIGITAL TWIN v13 — FINAL ENGINEERING AUDIT
+============================================================
+Trajectories: 140 | train=98 val=21 test=21 | RUL=120
+Finite=1 | RUL valid=1 | RUL monotonic=1 | D monotonic=1
+Failure endpoints=1 | physical bounds=1 | motor-pump coupling=1
+Torque balance=1 | calibration range=1 | fault observability=1
+Partition disjoint=1 | complete=1 | validation present=1
+STATUS: PASS — dataset accepted for Objectives 1–5.
+           <strong>fault</strong>           <strong>trajectory_id</strong>    <strong>D_start</strong>    <strong>D_end</strong>    <strong>speed_start</strong>    <strong>speed_end</strong>    <strong>flow_start</strong>    <strong>flow_end</strong>     <strong>head_start</strong>    <strong>head_end</strong>    <strong>current_start</strong>    <strong>current_end</strong>    <strong>torque_start</strong>    <strong>torque_end</strong>    <strong>slip_start</strong>    <strong>slip_end</strong>    <strong>phys_delta</strong>
+    <strong>___________________</strong>    <strong>_____________</strong>    <strong>_______</strong>    <strong>_____</strong>    <strong>___________</strong>    <strong>_________</strong>    <strong>__________</strong>    <strong>_________</strong>    <strong>__________</strong>    <strong>________</strong>    <strong>_____________</strong>    <strong>___________</strong>    <strong>____________</strong>    <strong>__________</strong>    <strong>__________</strong>    <strong>________</strong>    <strong>__________</strong>
+
+    "bearing_wear"               61            0         1        290.44        290.17      0.0031085     0.0031084      5.1158        5.086        1.9095          1.9113          1.0575         1.0843       0.017089     0.017585      0.030205
+    "bearing_wear"               62            0         1        290.73        289.61      0.0031493     0.0031432      5.0754       5.0736        1.8957          1.9013          1.0604         1.0868       0.017112     0.017699       0.02885
+    "bearing_wear"               63            0         1        291.48        291.14      0.0031236     0.0031159      5.1153       5.1002        1.8893            1.91          1.0644         1.0869       0.017028     0.017505      0.031629
+    "bearing_wear"               64            0         1        289.56         290.7      0.0031091     0.0031241      5.1265       5.1158        1.9007          1.9122          1.0616          1.084       0.017078      0.01748      0.029661
+    "bearing_wear"               65            0         1        291.37         290.2      0.0031536     0.0031525      5.0513       5.0653        1.8974          1.9106          1.0607         1.0939       0.017114     0.017576      0.028814
+    "bearing_wear"               66            0         1        289.62        288.97      0.0031089     0.0030995      5.1239       5.1016         1.909          1.9064          1.0527         1.0857       0.016992     0.017426      0.028112
+    "bearing_wear"               67            0         1        289.57        290.33      0.0031775     0.0031665      5.0385       5.0755        1.9076          1.9118          1.0676         1.0938       0.017106      0.01763      0.032292
+    "bearing_wear"               68            0         1        290.64        290.65      0.0031635     0.0031576      5.0777       5.0618        1.9032          1.9044          1.0598         1.0913       0.017167     0.017663      0.029636
+    "bearing_wear"               69            0         1        290.67        290.87      0.0031678     0.0031596      5.0445        5.043        1.9012          1.9145          1.0628         1.0924       0.017107     0.017655      0.028316
+    "bearing_wear"               70            0         1        289.66        289.49      0.0031129     0.0031105      5.0661       5.0927        1.8947          1.9123          1.0568         1.0846       0.017067     0.017467      0.029693
+    "bearing_wear"               71            0         1        290.25        289.28      0.0031344     0.0031214      5.0765       5.0825        1.9066          1.9036          1.0623          1.089       0.017099     0.017523      0.030201
+    "bearing_wear"               72            0         1        288.95        290.28      0.0031164     0.0031024      5.0996       5.1038        1.8882          1.9066           1.063         1.0842       0.017057      0.01757      0.031275
+    "bearing_wear"               73            0         1        290.24         290.3      0.0031352     0.0031224      5.0993       5.0901        1.9029          1.9095          1.0573         1.0895       0.017129     0.017526      0.031652
+    "bearing_wear"               74            0         1         289.6        290.57      0.0031291     0.0031054      5.0894       5.1009        1.9025           1.907           1.056         1.0829       0.017128     0.017522      0.031058
+    "bearing_wear"               75            0         1        290.16        291.72      0.0031047     0.0030992      5.1328       5.1306        1.8979          1.9047          1.0603         1.0878       0.017083      0.01753       0.03027
+    "bearing_wear"               76            0         1         290.9        289.89       0.003111     0.0031154      5.1057       5.0905        1.8967          1.9056          1.0587          1.089       0.017091     0.017519      0.030816
+    "bearing_wear"               77            0         1        289.03        290.45      0.0031494     0.0031438      5.0886       5.0629        1.8971          1.8996          1.0661         1.0915       0.017069     0.017553      0.030602
+    "bearing_wear"               78            0         1        290.54        289.93      0.0031131     0.0031243      5.1177       5.0639        1.8995          1.9031          1.0585         1.0834        0.01707     0.017543      0.028032
+    "bearing_wear"               79            0         1        290.34        290.07      0.0031335     0.0031384      5.0819       5.0927        1.9047           1.909          1.0607         1.0893       0.017103     0.017558      0.031474
+    "bearing_wear"               80            0         1        290.23        291.44       0.003136     0.0031491      5.0767       5.0933         1.898          1.9061          1.0603         1.0904       0.017122     0.017571        0.0313
+    "combined"                  121            0         1        289.98        290.97      0.0031134     0.0019282      5.1182       4.9351        1.8918          2.1353          1.0565        0.76609       0.017173     0.015302       0.17076
+    "combined"                  122            0         1        289.39        290.28      0.0031475     0.0019592      5.0845       4.8919        1.9025          2.1338          1.0612        0.76801       0.017058     0.015443       0.16446
+    "combined"                  123            0         1        289.83        291.06      0.0031579     0.0019707      5.0469       4.8842        1.9052          2.1388          1.0647        0.77665       0.017188     0.015536       0.15855
+    "combined"                  124            0         1        289.68        292.28      0.0031626     0.0019697      5.0505       4.8836        1.9006          2.1319           1.062        0.77186       0.017102     0.015451       0.16267
+    "combined"                  125            0         1        290.22        291.88       0.003109     0.0019237      5.1231       4.9088        1.8981          2.1255          1.0557        0.76749       0.017034     0.015336       0.15622
+    "combined"                  126            0         1        290.17        291.79      0.0031671     0.0019652      5.0631        4.901        1.9096          2.1361          1.0664        0.77276       0.017138     0.015515       0.15558
+    "combined"                  127            0         1         289.7           291      0.0031242     0.0019262      5.1077       4.9421        1.9072          2.1332          1.0586        0.76906       0.017027     0.015349       0.15374
+    "combined"                  128            0         1        289.11        291.46      0.0031482     0.0019668      5.0802       4.8991        1.9055          2.1272          1.0643        0.77348       0.017118     0.015469        0.1527
+    "combined"                  129            0         1        290.97        290.21      0.0031185      0.001926      5.1233       4.8975        1.9048          2.1399          1.0598        0.76697       0.016999     0.015346        0.1691
+    "combined"                  130            0         1        290.53        291.09      0.0031654     0.0019432      5.0716       4.9076        1.8988          2.1315          1.0612        0.77288       0.017172     0.015444       0.16982
+    "combined"                  131            0         1        289.61        291.47      0.0031284     0.0019252      5.0902       4.9184        1.8894          2.1263          1.0592        0.76288       0.017092     0.015387       0.16451
+    "combined"                  132            0         1        290.75        288.94      0.0031165     0.0019253      5.0914       4.8911        1.8954          2.1404          1.0597        0.76811        0.01706     0.015354       0.15137
+    "combined"                  133            0         1        290.38        291.95       0.003124     0.0019447      5.0815       4.8995        1.9041          2.1359          1.0599        0.76396       0.017041     0.015456       0.15045
+    "combined"                  134            0         1           290         290.7      0.0031293     0.0019401      5.1039       4.9094        1.9017          2.1329          1.0555        0.77167       0.017017     0.015442        0.1716
+    "combined"                  135            0         1        289.59        290.56      0.0030996     0.0019235      5.1182        4.916        1.8924          2.1205          1.0579        0.76511       0.016956     0.015346       0.16614
+    "combined"                  136            0         1        290.85        289.62      0.0031532     0.0019545      5.0854       4.8914        1.8938          2.1426          1.0639        0.76877       0.017091     0.015432       0.15228
+    "combined"                  137            0         1        291.64        290.89      0.0031064     0.0019159      5.1207       4.9166        1.9058          2.1259          1.0523        0.76463       0.016964     0.015368       0.17382
+    "combined"                  138            0         1        290.29        290.56      0.0031428     0.0019441       5.063       4.8861        1.9067          2.1253          1.0616        0.76737       0.017108     0.015446       0.15104
+    "combined"                  139            0         1        290.73        289.77      0.0031453     0.0019437      5.0931       4.8771        1.8913          2.1396           1.061        0.77044       0.017116     0.015439       0.15498
+    "combined"                  140            0         1        290.07        290.98      0.0031425     0.0019624      5.0759       4.8893        1.8967          2.1298          1.0656        0.76873       0.017061     0.015514       0.15902
+    "healthy"                     1            0         0        290.55        290.38      0.0031134     0.0031233      5.1071       5.0987        1.8912          1.8951           1.059          1.065       0.017079      0.01702    0.00047484
+    "healthy"                     2            0         0        290.41        290.03      0.0030987     0.0031182       5.134       5.1161        1.9044          1.8886          1.0585         1.0564       0.017032     0.017096     0.0021931
+    "healthy"                     3            0         0        289.04        289.77      0.0031447     0.0031455      5.0965       5.0676        1.9062          1.9126          1.0671         1.0631       0.017183     0.017091    0.00068922
+    "healthy"                     4            0         0        290.33        290.61      0.0031396     0.0031548      5.0866       5.0972        1.9083          1.8971          1.0589         1.0602       0.017117     0.017054     0.0022653
+    "healthy"                     5            0         0        290.25        290.05      0.0031598     0.0031548      5.0717       5.0852         1.901          1.9051          1.0661         1.0635       0.017077     0.017129     0.0013978
+    "healthy"                     6            0         0        291.06        290.18      0.0031108     0.0031171      5.1101       5.1153        1.9054          1.8983          1.0585         1.0509       0.017046     0.017001    0.00069266
+    "healthy"                     7            0         0        290.15        290.51      0.0031594     0.0031645      5.0534        5.084        1.9039          1.9111          1.0592         1.0621       0.017252     0.017115      0.001508
+    "healthy"                     8            0         0        290.28         290.2       0.003109     0.0031192      5.0831       5.1022         1.897          1.9074          1.0591         1.0572       0.017045     0.017013    0.00056838
+    "healthy"                     9            0         0        289.39        289.57      0.0031872     0.0031806      5.0725         5.06        1.8903           1.902          1.0669         1.0665       0.017092     0.017207    0.00043629
+    "healthy"                    10            0         0        289.53        290.78      0.0031505     0.0031478       5.075       5.0764        1.9034          1.9042          1.0624         1.0575       0.017103     0.017089    0.00052845
+    "healthy"                    11            0         0        290.48         290.8      0.0031378     0.0031282      5.0859       5.0733        1.8994           1.893          1.0593         1.0596       0.017103     0.017095    0.00058597
+    "healthy"                    12            0         0        290.65        290.55      0.0031039     0.0031232       5.145       5.0951        1.9005          1.9025          1.0572         1.0626       0.017059     0.017046    0.00061013
+    "healthy"                    13            0         0        290.37        289.36      0.0031128     0.0031198      5.1052       5.1303        1.8964          1.8934           1.057         1.0561       0.017072     0.017018     0.0024694
+    "healthy"                    14            0         0        290.93        291.23      0.0031144     0.0031208      5.1004       5.1274         1.894          1.8914          1.0598         1.0606       0.017025     0.017007     0.0022035
+    "healthy"                    15            0         0        289.43        290.27      0.0031738     0.0031787      5.0529       5.0507        1.8987          1.8992          1.0619         1.0635       0.017137     0.017203     0.0005629
+    "healthy"                    16            0         0        290.99        292.04      0.0031216     0.0031205      5.1131       5.1087        1.9037          1.9028          1.0595         1.0572       0.017041     0.017092    0.00056655
+    "healthy"                    17            0         0         291.2        290.64      0.0030987     0.0031186      5.1049       5.1463        1.9018          1.8984          1.0577         1.0552       0.016926     0.017025     0.0010196
+    "healthy"                    18            0         0        290.15        290.78       0.003101     0.0031094      5.1186       5.1152        1.8966          1.8908          1.0542         1.0604       0.016996     0.017062     0.0022971
+    "healthy"                    19            0         0        290.87        289.14      0.0031131     0.0031235      5.0856        5.106        1.9116          1.8973          1.0557         1.0549       0.017044      0.01698     0.0018882
+    "healthy"                    20            0         0        290.72        289.41       0.003178     0.0031741       5.059       5.0526        1.8978          1.9101          1.0648         1.0647       0.017141      0.01721    0.00062338
+    "motor_electrical"           81            0         1        290.01        286.01      0.0031261     0.0030828      5.1071       4.9368        1.9021          2.5775          1.0585         1.1999        0.01703     0.030971       0.34736
+    "motor_electrical"           82            0         1        291.09        286.74      0.0031647     0.0030937      5.0556       4.9363        1.8986           2.585          1.0638         1.1952       0.017136     0.031233       0.30516
+    "motor_electrical"           83            0         1        289.63        286.63      0.0031654     0.0031225      5.0736       4.9407        1.8925           2.581          1.0626         1.2055       0.017108     0.031329       0.34925
+    "motor_electrical"           84            0         1        288.74        286.74      0.0031493     0.0030872      5.1003       4.9375        1.9041          2.5692          1.0589         1.2008       0.017111     0.031124       0.31552
+    "motor_electrical"           85            0         1        290.47        285.42       0.003151     0.0030912      5.0605       4.9311         1.904          2.5743          1.0682         1.2011        0.01711     0.030988       0.29631
+    "motor_electrical"           86            0         1        289.98        287.17       0.003157     0.0031134      5.0833       4.9408        1.9032          2.5819          1.0628         1.2004       0.017045     0.031179       0.31844
+    "motor_electrical"           87            0         1        291.81        286.79      0.0031092     0.0030647      5.1125       4.9486        1.8972          2.5726          1.0552         1.2036       0.016987     0.030973       0.32036
+    "motor_electrical"           88            0         1        290.94        285.59      0.0031637      0.003139      5.0641       4.9158        1.8989           2.571          1.0644         1.2065       0.017129     0.031304       0.30826
+    "motor_electrical"           89            0         1        290.62         286.8      0.0031119     0.0030558      5.1069       4.9744        1.9145          2.5737          1.0544         1.1953       0.017015        0.031       0.32862
+    "motor_electrical"           90            0         1        291.14        285.92       0.003156     0.0031102      5.0958       4.9111        1.9132          2.5714          1.0585         1.2027       0.017222     0.031334       0.29307
+    "motor_electrical"           91            0         1        291.02        286.38      0.0031127     0.0030774      5.1158       4.9773        1.9045          2.5843          1.0593         1.1986       0.017061     0.031027       0.36112
+    "motor_electrical"           92            0         1        291.08        285.18      0.0031813     0.0031364      5.0559       4.9302        1.9007          2.5823          1.0648         1.2059       0.017208     0.031257       0.34499
+    "motor_electrical"           93            0         1        290.31        285.43      0.0031605     0.0031141      5.0858       4.9284        1.9033          2.5739          1.0611         1.2116       0.017119     0.031139       0.34572
+    "motor_electrical"           94            0         1        290.67        286.54      0.0031384     0.0030856      5.0978       4.9557        1.8957          2.5779          1.0553         1.1954       0.017091      0.03102       0.31441
+    "motor_electrical"           95            0         1        290.01        285.81      0.0031064     0.0030731      5.1228       4.9604        1.8917          2.5755          1.0544         1.1939       0.017081      0.03105       0.31738
+    "motor_electrical"           96            0         1        290.38        285.96       0.003133     0.0030845      5.0833       4.9413        1.8965          2.5851          1.0635         1.1953       0.017148     0.031139       0.32369
+    "motor_electrical"           97            0         1        291.11        285.53      0.0031687     0.0031256      5.0638       4.9102        1.9104          2.5634           1.065          1.199       0.017095     0.031254       0.34556
+    "motor_electrical"           98            0         1        289.26        286.16      0.0031591     0.0031277      5.0522       4.9425        1.8957          2.5863          1.0637         1.2056        0.01712     0.031078       0.31013
+    "motor_electrical"           99            0         1        290.87        287.25      0.0031099     0.0030706      5.1169       4.9522        1.8927           2.578          1.0574          1.195       0.016913     0.031026       0.31805
+    "motor_electrical"          100            0         1        290.02        286.51      0.0031296     0.0030769       5.101       4.9507        1.8986           2.573          1.0585         1.1948       0.017079     0.031041        0.3183
+    "pump_wear"                  21            0         1        288.94        289.73      0.0031246     0.0027712      5.0859       4.0359        1.9033          1.9263          1.0612        0.96499       0.017076     0.015541       0.50723
+    "pump_wear"                  22            0         1        290.01        291.05      0.0031085     0.0027599      5.1238       4.0517        1.9032          1.9351          1.0544        0.96568       0.017002     0.015477       0.52379
+    "pump_wear"                  23            0         1         290.1        290.18      0.0031484     0.0027955      5.0894       4.0408        1.9067          1.9242          1.0561        0.96948       0.017086      0.01556       0.53209
+    "pump_wear"                  24            0         1        291.72        290.72      0.0031446     0.0027816      5.0754       4.0564        1.9027          1.9283          1.0665        0.96968       0.017057     0.015557       0.49128
+    "pump_wear"                  25            0         1        290.17        290.39      0.0031217      0.002764      5.1087       4.0397        1.8971           1.935          1.0651        0.96816       0.017094     0.015464       0.54224
+    "pump_wear"                  26            0         1        291.23        291.61      0.0031154      0.002767      5.0983       4.0649        1.8987          1.9303          1.0588        0.96536       0.016992     0.015534       0.52275
+    "pump_wear"                  27            0         1        290.49        291.23      0.0031635     0.0028164      5.0601        4.021        1.9051          1.9372          1.0646        0.97557       0.017158     0.015613       0.48062
+    "pump_wear"                  28            0         1        290.44        290.18      0.0031116     0.0027634      5.1006       4.0404        1.8912          1.9307            1.06        0.96652       0.017047     0.015495       0.54154
+    "pump_wear"                  29            0         1        289.17        290.98       0.003153      0.002795      5.0798       4.0251         1.903          1.9312           1.064        0.96966       0.017113      0.01551       0.47342
+    "pump_wear"                  30            0         1        289.65        290.07      0.0031011     0.0027608      5.0955       4.0611        1.8894          1.9342          1.0592        0.96554       0.016988      0.01549       0.55125
+    "pump_wear"                  31            0         1        289.32        291.16      0.0030901     0.0027473      5.1166       4.0444        1.9003          1.9347          1.0575          0.966        0.01699      0.01543       0.55707
+    "pump_wear"                  32            0         1        290.63         289.6       0.003161     0.0028055      5.0638       4.0043        1.8918          1.9251          1.0635         0.9715       0.017185     0.015633       0.51474
+    "pump_wear"                  33            0         1        291.02        291.44      0.0031026     0.0027671      5.1155       4.0642        1.8962          1.9373          1.0581         0.9677       0.017031      0.01552       0.55455
+    "pump_wear"                  34            0         1        289.65        289.91      0.0031056     0.0027689      5.1146       4.0585        1.8978          1.9216          1.0557        0.96779        0.01706     0.015505       0.47351
+    "pump_wear"                  35            0         1         289.1        290.89      0.0031493     0.0028006      5.0747        4.028        1.9059           1.934          1.0668        0.97466       0.017158     0.015587       0.49292
+    "pump_wear"                  36            0         1        290.99        291.01      0.0031117     0.0027561      5.1154       4.0568        1.8985          1.9294           1.058        0.96919       0.017049     0.015499       0.50155
+    "pump_wear"                  37            0         1        290.92        291.66      0.0031285     0.0027735      5.1114       4.0248        1.9037          1.9329           1.064         0.9692        0.01707     0.015552       0.45873
+    "pump_wear"                  38            0         1        290.81        291.82      0.0031127      0.002754      5.1275       4.0611         1.901          1.9311          1.0596        0.96466       0.017007     0.015443       0.53414
+    "pump_wear"                  39            0         1        290.85        289.47      0.0031374     0.0027843      5.1105       4.0442        1.8992          1.9269           1.063        0.96693       0.017054     0.015607       0.50168
+    "pump_wear"                  40            0         1        291.75         290.9      0.0031064     0.0027532      5.1126       4.0591        1.9119          1.9256          1.0546        0.96716       0.017091     0.015519        0.5525
+    "scaling"                    41            0         1        290.62         291.1       0.003109     0.0018144      5.1071       6.0858        1.8941          1.8668          1.0553        0.82296          0.017     0.013136       0.60584
+    "scaling"                    42            0         1         291.5        292.12      0.0031121     0.0018204      5.1298       6.0679         1.913          1.8634          1.0527        0.82389        0.01706     0.013211       0.61427
+    "scaling"                    43            0         1        290.95        290.31      0.0031415     0.0018431      5.0901       6.0652        1.8993          1.8729          1.0589        0.83098       0.017115      0.01327       0.66993
+    "scaling"                    44            0         1        290.84        290.53      0.0031259     0.0018158      5.0919       6.0585        1.9005          1.8618          1.0588        0.82355       0.017023     0.013123       0.61232
+    "scaling"                    45            0         1        291.02         291.3      0.0031574     0.0018499      5.0842       6.0535        1.9064          1.8653          1.0592        0.83079       0.017173     0.013287       0.62746
+    "scaling"                    46            0         1        291.93        292.24      0.0031684     0.0018541      5.0755       6.0866        1.8931          1.8639           1.062        0.83026       0.017187     0.013261       0.64613
+    "scaling"                    47            0         1        290.55         292.2      0.0031689     0.0018539      5.0707       6.0523        1.9038          1.8688           1.062        0.83009       0.017158     0.013385       0.64045
+    "scaling"                    48            0         1         291.8         291.3      0.0031331     0.0018383      5.0953       6.0844        1.8964           1.858           1.059        0.82856        0.01704     0.013199       0.60772
+    "scaling"                    49            0         1        289.53        291.97      0.0031533     0.0018443      5.0747       6.0406        1.9015          1.8636          1.0622        0.82741       0.017129     0.013304       0.65175
+    "scaling"                    50            0         1        290.22        291.54      0.0031165     0.0018228      5.1275       6.0776        1.8968          1.8551          1.0583         0.8232       0.017101     0.013152       0.62016
+    "scaling"                    51            0         1         290.9        291.02      0.0031782     0.0018626      5.0594        6.057        1.9005          1.8717          1.0629        0.83568       0.017188      0.01333       0.67232
+    "scaling"                    52            0         1        290.52        291.91      0.0031691     0.0018578      5.0703       6.0788        1.9003          1.8603          1.0642          0.832       0.017115     0.013272       0.68098
+    "scaling"                    53            0         1         290.6        290.25      0.0031301     0.0018271      5.0932       6.0944        1.8966          1.8586          1.0592        0.82587       0.017071     0.013192       0.63236
+    "scaling"                    54            0         1         290.1        291.51      0.0031037     0.0018343      5.1111       6.0588        1.9032          1.8539          1.0655        0.82697        0.01703     0.013115       0.61491
+    "scaling"                    55            0         1        290.63           291      0.0031107     0.0018231      5.1091       6.0787        1.9031          1.8675          1.0603        0.82502       0.017046     0.013241       0.64078
+    "scaling"                    56            0         1        290.21        291.62      0.0031437     0.0018341      5.0963       6.0708        1.8939          1.8614          1.0635        0.82582       0.017096     0.013289        0.6155
+    "scaling"                    57            0         1        289.79         292.7      0.0031488     0.0018433      5.0713       6.0824         1.905          1.8573          1.0653        0.82907       0.017129     0.013274        0.6585
+    "scaling"                    58            0         1        290.44        291.11      0.0031346     0.0018263      5.0936        6.074        1.8977          1.8575          1.0592        0.83254        0.01707     0.013239       0.66844
+    "scaling"                    59            0         1        290.22        291.82      0.0031491     0.0018418      5.0966       6.0871        1.8957          1.8567          1.0652        0.82878       0.017172      0.01325       0.65054
+    "scaling"                    60            0         1        291.03        291.24      0.0031255     0.0018169      5.0854       6.0841        1.9057          1.8559          1.0605        0.82412       0.017083     0.013235       0.58108
+    "shaft_degradation"         101            0         1         289.5         290.1      0.0031668     0.0031713      5.0781        5.073        1.9071           1.899          1.0603         1.0619       0.017199     0.017152      0.025748
+    "shaft_degradation"         102            0         1        289.65        291.23      0.0031227     0.0031339      5.0979       5.0889        1.9021          1.8958          1.0576         1.0616       0.017027     0.017169      0.025186
+    "shaft_degradation"         103            0         1        288.95        290.27      0.0031643     0.0031682      5.0732       5.0709        1.8973          1.8997          1.0637         1.0635       0.017138     0.017132      0.023917
+    "shaft_degradation"         104            0         1        290.65        290.95       0.003155     0.0031577      5.0548       5.0969        1.9054          1.9033          1.0596         1.0633       0.017111     0.017079      0.023714
+    "shaft_degradation"         105            0         1        290.17        289.14      0.0031077     0.0031044      5.1196       5.1079        1.9033          1.8978          1.0578         1.0596       0.017078     0.016961       0.02269
+    "shaft_degradation"         106            0         1        289.43        290.22      0.0031554     0.0031419      5.0758       5.0853        1.9056          1.8972          1.0658         1.0611       0.017091     0.017208       0.02479
+    "shaft_degradation"         107            0         1        290.04        289.92      0.0031226     0.0031296      5.1056       5.0616        1.8997          1.8997          1.0583           1.06       0.017082     0.017073      0.025639
+    "shaft_degradation"         108            0         1         290.2        289.56       0.003148     0.0031502       5.081       5.0888        1.8993          1.9066          1.0642         1.0646       0.017071     0.017041      0.026515
+    "shaft_degradation"         109            0         1        290.61        290.14      0.0031007        0.0031      5.1318       5.1165        1.8979          1.8945          1.0594         1.0609       0.016975     0.016946      0.026028
+    "shaft_degradation"         110            0         1         290.8        291.08      0.0031769     0.0031842      5.0641       5.0713        1.8997          1.8982          1.0666          1.068       0.017161     0.017093      0.026247
+    "shaft_degradation"         111            0         1        289.49        289.69      0.0031394     0.0031388      5.0779       5.0756        1.9026          1.9017          1.0617         1.0634       0.017121     0.017098      0.023729
+    "shaft_degradation"         112            0         1        290.24        289.37      0.0031118     0.0031027      5.1134       5.0953        1.9026          1.9021          1.0573          1.059       0.017134     0.016999      0.026747
+    "shaft_degradation"         113            0         1        291.95        291.05      0.0031164     0.0031081      5.0948        5.142         1.898          1.8989          1.0593         1.0593       0.017009     0.017049       0.02427
+    "shaft_degradation"         114            0         1        291.24        289.89      0.0031328     0.0031264      5.0929        5.096        1.9008          1.8961          1.0577         1.0582       0.017049     0.017106      0.026568
+    "shaft_degradation"         115            0         1        289.41        290.04      0.0031246      0.003113      5.1002       5.0842        1.9014          1.9044          1.0538         1.0601        0.01708     0.017179      0.022832
+    "shaft_degradation"         116            0         1         290.5        290.29      0.0031224      0.003112      5.0957       5.0988        1.8979           1.895          1.0623         1.0595       0.017021     0.017053      0.025258
+    "shaft_degradation"         117            0         1        289.66        291.51      0.0031071     0.0031114       5.137       5.1135        1.8983          1.8979          1.0573         1.0562       0.017016     0.017002      0.024713
+    "shaft_degradation"         118            0         1        289.38        290.33      0.0031706     0.0031742      5.0521       5.0748        1.9076          1.9004          1.0634          1.065       0.017123     0.017136      0.023261
+    "shaft_degradation"         119            0         1        291.01        290.27       0.003166      0.003162      5.0723       5.0878        1.8971          1.8981          1.0617         1.0665       0.017198     0.017166      0.027155
+    "shaft_degradation"         120            0         1        289.23        290.73      0.0031419     0.0031422      5.0897       5.0758        1.9042             1.9          1.0583         1.0629       0.017114     0.017122      0.024156
+
+Stage DigitalTwin finished in 5.9 min.
+
+#################### STAGE: DigitalTwin ####################
+Frequency-command correction: 0 (0 = thesis dataset)
+=== ESP DIGITAL TWIN v13 PILOT DATASET ===
+Scenarios: 7 | trajectories/scenario: 3 | total: 21
+Generated   1/ 21: healthy            | Tf= 90.000 h | samples=901
+Generated   2/ 21: healthy            | Tf= 90.000 h | samples=901
+<a href="matlab: opentoline('C:\Program Files\MATLAB\R2024b\toolbox\matlab\randfun\rng.m',184,1)">184 </a>        end
+if system_dependent('IsDebugMode')==1, dbquit; end
+export_dataset_package
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('rmdir')" style="font-weight:bold">rmdir</a>
+C:\Users\Grace
+Sax\AppData\Local\Temp\Rar$DIa2640.18276.rartemp\release\meta\export_log.txt
+could not be removed.
+C:\Users\Grace
+Sax\AppData\Local\Temp\Rar$DIa2640.18276.rartemp\release\meta\export_log.txt
+could not be removed.
+C:\Users\Grace
+Sax\AppData\Local\Temp\Rar$DIa2640.18276.rartemp\release\meta\export_log.txt
+could not be removed.
+
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('export_dataset_package', 'C:\Users\Grace Sax\AppData\Local\Temp\Rar$DIa2640.18276.rartemp\export_dataset_package.m', 28)" style="font-weight:bold">export_dataset_package</a> (<a href="matlab: opentoline('C:\Users\Grace Sax\AppData\Local\Temp\Rar$DIa2640.18276.rartemp\export_dataset_package.m',28,0)">line 28</a>)
+if exist(rel,'dir'), rmdir(rel,'s'); end
+                     ^^^^^^^^^^^^^^
+} 
+export_dataset_package
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('export_dataset_package', 'C:\Users\Grace Sax\AppData\Local\Temp\Rar$DIa2640.18276.rartemp\export_dataset_package.m', 28)" style="font-weight:bold">export_dataset_package</a> (<a href="matlab: opentoline('C:\Users\Grace Sax\AppData\Local\Temp\Rar$DIa2640.18276.rartemp\export_dataset_package.m',28,0)">line 28</a>)
+This script is running from a temporary folder (C:\Users\Grace
+Sax\AppData\Local\Temp\Rar$DIa2640.18276.rartemp).
+Extract the zip first, then copy export_dataset_package.m into your
+ESP_PdM_Thesis_MATLAB folder and run it from there.
+} 
+espset_pipeline
+Export started 28-Dec-2026 10:54:14
+[code] copied 01_DigitalTwin
+[code] copied common
+[code] copied RUN_ALL_ESP_PdM.m
+[code] copied run_ALL_v20.m
+[data] dataset file: C:\Users\Grace Sax\Downloads\ESP_PdM_Thesis_MATLAB\results\MAT_Results\DigitalTwin\ESP_RUL_Full_Dataset_v13.mat
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('espset_pipeline>find_trajectories', 'C:\Users\Grace Sax\Downloads\ESP_PdM_Thesis_MATLAB\espset_pipeline.m', 231)" style="font-weight:bold">espset_pipeline>find_trajectories</a> (<a href="matlab: opentoline('C:\Users\Grace Sax\Downloads\ESP_PdM_Thesis_MATLAB\espset_pipeline.m',231,0)">line 231</a>)
+Could not find the trajectories in the .mat file. Variables found: DS. Set
+datasetFile to the right file or send the variable list.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('espset_pipeline', 'C:\Users\Grace Sax\Downloads\ESP_PdM_Thesis_MATLAB\espset_pipeline.m', 77)" style="font-weight:bold">espset_pipeline</a> (<a href="matlab: opentoline('C:\Users\Grace Sax\Downloads\ESP_PdM_Thesis_MATLAB\espset_pipeline.m',77,0)">line 77</a>)
+[T, splitVec, how] = find_trajectories(S);
+                     ^^^^^^^^^^^^^^^^^^^^
+} 
+uiopen('C:\Users\Grace Sax\Downloads\export_dataset_package.m',1)
+export_dataset_package
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('export_dataset_package', 'C:\Users\Grace Sax\Downloads\export_dataset_package.m', 33)" style="font-weight:bold">export_dataset_package</a> (<a href="matlab: opentoline('C:\Users\Grace Sax\Downloads\export_dataset_package.m',33,0)">line 33</a>)
+01_DigitalTwin was not found in C:\Users\Grace Sax\Downloads.
+Copy export_dataset_package.m into the ESP_PdM_Thesis_MATLAB folder (the one
+that holds 01_DigitalTwin, common and RUN_ALL_ESP_PdM.m) and run it there.
+} 
+%% export_dataset_package.m
+% Packages the ESP digital-twin code, dataset, split, audit results, figures
+% and environment details for the dataset article and the GitHub release.
+%
+% HOW TO USE
+%   1. Copy this file into the root of ESP_PdM_Thesis_MATLAB (the folder that
+%      holds RUN_ALL_ESP_PdM.m, 01_DigitalTwin and common).
+%   2. Check the four settings in the CONFIG block below.
+%   3. Run it in MATLAB R2024b:   >> export_dataset_package
+%   4. Send back the zip it names at the end (release_<date_time>.zip).
+%
+% Nothing in the original package is changed: everything is written to the
+% a new folder release_<date_time> next to this file, so earlier runs are kept.
+
+clear; clc;
+
+%% ---------------- CONFIG (check these four lines) ----------------
+pkgRoot      = fileparts(mfilename('fullpath'));   % package root
+datasetFile  = '';      % leave '' to search results/MAT_Results automatically,
+                        % or give the full path of the .mat file with the 140 trajectories
+doRegenerate = false;   % true = regenerate the 140 trajectories and time the run
+generatorFcn = '';      % name of the script/function that generates the dataset
+                        % (e.g. 'run_DT_generator'); used only when doRegenerate = true
+%% -----------------------------------------------------------------
+
+fclose('all');                                    % release files left open by an earlier failed run
+if contains(pkgRoot, {'Rar$', [filesep 'Temp' filesep]}, 'IgnoreCase', true)
+    error(['This script is running from a temporary folder (%s).\n' ...
+           'Extract the zip first, then copy export_dataset_package.m into your ' ...
+           'ESP_PdM_Thesis_MATLAB folder and run it from there.'], pkgRoot);
+end
+if ~exist(fullfile(pkgRoot,'01_DigitalTwin'),'dir')
+    error(['01_DigitalTwin was not found in %s.\n' ...
+           'Copy export_dataset_package.m into the ESP_PdM_Thesis_MATLAB folder ' ...
+           '(the one that holds 01_DigitalTwin, common and RUN_ALL_ESP_PdM.m) and run it there.'], pkgRoot);
+end
+rel   = fullfile(pkgRoot, ['release_' char(datetime('now','Format','yyyyMMdd_HHmmss'))]);
+dirs  = {'code','data','data/trajectories','audit','figures','meta'};
+for d = dirs, mkdir(fullfile(rel, d{1})); end
+logf  = fopen(fullfile(rel,'meta','export_log.txt'),'w');
+say   = @(varargin) fprintf_both(logf, varargin{:});
+say('Export started %s\n', char(datetime('now')));
+{Unrecognized function or variable 'fprintf_both'.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('@(varargin)fprintf_both(logf,varargin{:})')" style="font-weight:bold">@(varargin)fprintf_both(logf,varargin{:})</a>
+} 
+espset_pipeline
+Export started 28-Dec-2026 10:56:33
+[code] copied 01_DigitalTwin
+[code] copied common
+[code] copied RUN_ALL_ESP_PdM.m
+[code] copied run_ALL_v20.m
+[data] dataset file: C:\Users\Grace Sax\Downloads\ESP_PdM_Thesis_MATLAB\results\MAT_Results\DigitalTwin\ESP_RUL_Full_Dataset_v13.mat
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('espset_pipeline>find_trajectories', 'C:\Users\Grace Sax\Downloads\ESP_PdM_Thesis_MATLAB\espset_pipeline.m', 231)" style="font-weight:bold">espset_pipeline>find_trajectories</a> (<a href="matlab: opentoline('C:\Users\Grace Sax\Downloads\ESP_PdM_Thesis_MATLAB\espset_pipeline.m',231,0)">line 231</a>)
+Could not find the trajectories in the .mat file. Variables found: DS. Set
+datasetFile to the right file or send the variable list.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('espset_pipeline', 'C:\Users\Grace Sax\Downloads\ESP_PdM_Thesis_MATLAB\espset_pipeline.m', 77)" style="font-weight:bold">espset_pipeline</a> (<a href="matlab: opentoline('C:\Users\Grace Sax\Downloads\ESP_PdM_Thesis_MATLAB\espset_pipeline.m',77,0)">line 77</a>)
+[T, splitVec, how] = find_trajectories(S);
+                     ^^^^^^^^^^^^^^^^^^^^
+} 
+%% export_dataset_package.m
+% Packages the ESP digital-twin code, dataset, split, audit results, figures
+% and environment details for the dataset article and the GitHub release.
+%
+% HOW TO USE
+%   1. Copy this file into the root of ESP_PdM_Thesis_MATLAB (the folder that
+%      holds RUN_ALL_ESP_PdM.m, 01_DigitalTwin and common).
+%   2. Check the four settings in the CONFIG block below.
+%   3. Run it in MATLAB R2024b:   >> export_dataset_package
+%   4. Send back the zip it names at the end (release_<date_time>.zip).
+%
+% Nothing in the original package is changed: everything is written to the
+% a new folder release_<date_time> next to this file, so earlier runs are kept.
+
+clear; clc;
+
+%% ---------------- CONFIG (check these four lines) ----------------
+pkgRoot      = fileparts(mfilename('fullpath'));   % package root
+datasetFile  = '';      % leave '' to search results/MAT_Results automatically,
+                        % or give the full path of the .mat file with the 140 trajectories
+doRegenerate = false;   % true = regenerate the 140 trajectories and time the run
+generatorFcn = '';      % name of the script/function that generates the dataset
+                        % (e.g. 'run_DT_generator'); used only when doRegenerate = true
+%% -----------------------------------------------------------------
+
+fclose('all');                                    % release files left open by an earlier failed run
+if contains(pkgRoot, {'Rar$', [filesep 'Temp' filesep]}, 'IgnoreCase', true)
+    error(['This script is running from a temporary folder (%s).\n' ...
+           'Extract the zip first, then copy export_dataset_package.m into your ' ...
+           'ESP_PdM_Thesis_MATLAB folder and run it from there.'], pkgRoot);
+end
+if ~exist(fullfile(pkgRoot,'01_DigitalTwin'),'dir')
+    error(['01_DigitalTwin was not found in %s.\n' ...
+           'Copy export_dataset_package.m into the ESP_PdM_Thesis_MATLAB folder ' ...
+           '(the one that holds 01_DigitalTwin, common and RUN_ALL_ESP_PdM.m) and run it there.'], pkgRoot);
+end
+rel   = fullfile(pkgRoot, ['release_' char(datetime('now','Format','yyyyMMdd_HHmmss'))]);
+dirs  = {'code','data','data/trajectories','audit','figures','meta'};
+for d = dirs, mkdir(fullfile(rel, d{1})); end
+logf  = fopen(fullfile(rel,'meta','export_log.txt'),'w');
+say   = @(varargin) fprintf_both(logf, varargin{:});
+say('Export started %s\n', char(datetime('now')));
+{Unrecognized function or variable 'fprintf_both'.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('@(varargin)fprintf_both(logf,varargin{:})')" style="font-weight:bold">@(varargin)fprintf_both(logf,varargin{:})</a>
+} 
+cd 'C:\Users\Grace Sax\Downloads\ESP_PdM_Thesis_MATLAB'
+export_dataset_package
+{Error using <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('export_dataset_package', 'C:\Users\Grace Sax\Downloads\export_dataset_package.m', 33)" style="font-weight:bold">export_dataset_package</a> (<a href="matlab: opentoline('C:\Users\Grace Sax\Downloads\export_dataset_package.m',33,0)">line 33</a>)
+01_DigitalTwin was not found in C:\Users\Grace Sax\Downloads.
+Copy export_dataset_package.m into the ESP_PdM_Thesis_MATLAB folder (the one that
+holds 01_DigitalTwin, common and RUN_ALL_ESP_PdM.m) and run it there.
+} 
+espset_pipeline
+Export started 28-Dec-2026 10:57:53
+[code] copied 01_DigitalTwin
+[code] copied common
+[code] copied RUN_ALL_ESP_PdM.m
+[code] copied run_ALL_v20.m
+[data] dataset file: C:\Users\Grace Sax\Downloads\ESP_PdM_Thesis_MATLAB\results\MAT_Results\DigitalTwin\ESP_RUL_Full_Dataset_v13.mat
+[data] found 140 trajectories (cell array of tables at S.DS.trajectories)
+[data] 99566 samples written; split.csv written
+[data] data_dictionary.csv: 36 columns (thesis says 36)
+[audit] copied DT_Audit_Full.csv
+[audit] copied DT_Audit_Pilot.csv
+[audit] copied DT_Fault_Observability.csv
